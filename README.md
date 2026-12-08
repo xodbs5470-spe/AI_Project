@@ -1,5 +1,18 @@
 # 🐷 저금이돈 — AI 기반 맞춤형 지출 관리 & 절약 코칭
 
+<p align="center">
+  <a href="https://ai-project-hhlw.onrender.com/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20%EB%B0%94%EB%A1%9C%20%EC%B2%B4%ED%97%98%ED%95%98%EA%B8%B0-ai--project--hhlw.onrender.com-FF5A5F?style=for-the-badge" alt="바로 체험하기" height="60">
+  </a>
+</p>
+
+<h2 align="center">👉 <a href="https://ai-project-hhlw.onrender.com/">https://ai-project-hhlw.onrender.com</a> 👈</h2>
+
+<p align="center">설치 없이 위 링크를 누르면 바로 사용할 수 있어요. (PC·휴대폰 모두 가능)<br>
+<sub>무료 서버라 오래 접속이 없었다면 첫 화면이 뜨기까지 30초~1분 정도 걸릴 수 있어요.</sub></p>
+
+---
+
 > **목표 달성을 위한 스마트한 소비 가이드!**  
 > AI가 일일 지출 한도를 계산해주고, 지출 내역을 분석하여 리밸런싱해주는 개인 맞춤형 가계부 서비스입니다.
 
